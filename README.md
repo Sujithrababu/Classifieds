@@ -54,6 +54,7 @@ local-classifieds/
 │   │   ├── components/
 │   │   └── contexts/ # AuthContext
 └── README.md
+
 📖 API Documentation
 Endpoint	Method	Auth	Description
 /api/auth/register	POST	-	Create account
